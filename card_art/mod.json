@@ -2,7 +2,7 @@
   "format": 1,
   "id": "card_art",
   "name": "Card Art Switcher",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "author": "CCB-TEAM",
   "description": "Switch card art on the card detail page; import your own pictures and GIFs (with a 1:1 cropper) and manage art packs.",
   "depends": [
