@@ -6,6 +6,8 @@ KARDS 的 [kmod](https://github.com/CCB-TEAM/kmod-docs) 模组：在卡牌详情
 - 导入 GIF 做动态卡图，同样可以裁切
 - 卡图包管理：搜索、预览、启用停用、重命名、删除、导出和导入 `.artpack`
 
+![预览](card_art/cover.jpg)
+
 需要 kmod 加载器 0.4.0 或更高版本，支持 Android 和 Windows。
 
 ## 安装
