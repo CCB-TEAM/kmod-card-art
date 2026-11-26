@@ -1,0 +1,20 @@
+name: release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: pack
+        run: |
+          version=$(python3 -c "import json;print(json.load(open('card_art/mod.json'))['version'])")
+          test "v$version" = "$GITHUB_REF_NAME" || { echo "tag $GITHUB_REF_NAME does not match mod.json version $version"; exit 1; }
+          (cd card_art && zip -r "../card_art-$version.kmod" .)
+      - name: publish
+        run: gh release create "$GITHUB_REF_NAME" card_art-*.kmod --title "$GITHUB_REF_NAME" --generate-notes
+        env:
+          GH_TOKEN: ${{ github.token }}
