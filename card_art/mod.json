@@ -7,7 +7,7 @@
   "description": "Switch card art on the card detail page; import your own pictures and GIFs (with a 1:1 cropper) and manage art packs.",
   "depends": [
     "kmod>=0.4.0",
-    "kards>=1.61"
+    "kards>=1.50"
   ],
   "cover": "cover.jpg"
 }
